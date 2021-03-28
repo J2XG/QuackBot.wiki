@@ -8,40 +8,77 @@
 <br>
 **_Admin commands_**:
 <br>
-`ban` [member] [reason]  **this bans a user**
+`changeprefix` [new prefix] **Changes the prefix of the bot in the guild**
 <br>
-`unban` [member] [reason] **this unbans a user**
+`ban` [member] [reason]  **bans a user**
 <br>
-`kick` [member] [reason] **this kicks a user**
+`unban` [member] [reason] **unbans a user**
 <br>
-`clear` [amount] **this deletes a number of messages from the channel**
+`kick` [member] [reason] **kicks a user**
 <br>
-`pc` **this clones then deletes the channel**
+`clear` [amount] **deletes a number of messages from the channel**
 <br>
-`mute` [member] **this mutes a member**
+`pc` **clones then deletes the channel**
 <br>
-`unmute` [member] **this unmutes a member**
+`mute` [member] **mutes a member**
 <br>
-`timeout` [member] [minutes] **this mutes a member for a select number of minutes**
+`unmute` [member] **unmutes a member**
 <br>
-`lockdown` [ON or OFF] **this turns on auto kick so you can stop a raid**
+`timeout` [member] [minutes] **mutes a member for a select number of minutes**
+<br>
+`lockdown` [ON or OFF] **turns on auto kick so you can stop a raid**
 <br>
 **_Utilities_**:
 <br>
-`av` (member) **this shows you a members avatar**
+`av` (member) **shows you a members avatar**
 <br>
-`memlist` **this dms you a list of every member in the guild**
+`memlist` **dms you a list of every member in the guild**
 <br>
-`whois` (member) **this shows you a text wall about the member**
+`whois` (member) **shows you a text wall about the member**
 <br>
-`pinhere` **this creates a webhook and sets up the bot to repost pined messages**
+`pinhere` **creates a webhook and sets up the bot to repost pined messages**
 <br>
-`weather` [city] **this shows you the weather of a city**
+`weather` [city] **shows you the weather of a city**
 <br>
-`serverinfo` **this shows you info about the server**
-`pass` **this creates a strong random password for you**
+`serverinfo` **shows you info about the server**
 <br>
-`up` **this shows you the uptime of the bot**
+`pass` **creates a strong random password for you**
 <br>
-`log` [text] **this saves the text that you typed to a file so i can read it**
+`up` **shows you the uptime of the bot**
 <br>
+`log` [text] **saves the text that you typed to a file so i can read it**
+<br>
+`nick` [member] [nickname] **changes the nick name of a user**
+<br>
+`rnick` [member] **removes a nickname from a member**
+<br>
+`botinvite` **sends a link to invite the bot to your server**
+<br>
+`vcnuke` [member ID] [Voice channel 1 ID] [Voice channel 2 ID] **this drags a user between VCs rapidly**
+<br>
+`tr` [language] [text] **translates text for you**
+<br>
+`status` **Shows the status of the bot**
+<br>
+`setup` **Recreates the qlogs channel if you deleted it**
+<br>
+**_Fun Commands_**:
+<br>
+`8ball` [question] **the bot is a magic 8ball**
+<br>
+`hello` **The bot will say hi to you**
+<br>
+`coinflip` **Flips a coin**
+<br>
+`guess` **guess a number 1-10**
+<br>
+`ping` **shows the ping of the bot**
+<br>
+`udef` [word] **shows the preview of urban dictonary**
+<br>
+`cap` [Image file not link] [text] **puts text over an image at the top if poossible**
+<br>
+`poke` [member] **pokes a user**
+<br>
+
+### More commands will be comming soon, if you have any bug reports message me on discord @J2XG#0003
