@@ -80,7 +80,7 @@
 <br>
 `poke` [member] **pokes a user**
 <br>
-`rword` **sends a random word from the English language
+`rword` **sends a random word from the English language**
 <br>
 
 ### More commands will be coming soon, if you have any bug reports message me on discord @J2XG#0003
