@@ -10,31 +10,35 @@
 <br>
 `changeprefix` [new prefix] **Changes the prefix of the bot in the guild**
 <br>
-`ban` [member] [reason]  **bans a user**
+`ban` [@mention] (reason)  **bans a user**
 <br>
-`unban` [member] [reason] **unbans a user**
+`unban` [@mention] (reason) **unbans a user**
 <br>
-`kick` [member] [reason] **kicks a user**
+`kick` [@mention] (reason) **kicks a user**
 <br>
 `clear` [amount] **deletes a number of messages from the channel**
 <br>
 `pc` **clones then deletes the channel**
 <br>
-`mute` [member] **mutes a member**
+`mute` [@mention] **mutes a member**
 <br>
-`unmute` [member] **unmutes a member**
+`unmute` [@mention] **unmutes a member**
 <br>
-`timeout` [member] [minutes] **mutes a member for a select number of minutes**
+`imute` [@mention] **revokes image perms for a user**
+<br>
+`timeout` [@mention] [minutes] **mutes a member for a select number of minutes**
 <br>
 `lockdown` [ON or OFF] **turns on auto kick so you can stop a raid**
 <br>
+`adminlist` **pings ever admin in the guild**
+<br>
 **_Utilities_**:
 <br>
-`av` (member) **shows you a members avatar**
+`av` (@mention) **shows you a members avatar**
 <br>
 `memlist` **dms you a list of every member in the guild**
 <br>
-`whois` (member) **shows you a text wall about the member**
+`whois` (@mention) **shows you a text wall about the member**
 <br>
 `pinhere` **creates a web-hook and sets up the bot to repost pined messages**
 <br>
@@ -48,9 +52,9 @@
 <br>
 `log` [text] **saves the text that you typed to a file so i can read it**
 <br>
-`nick` [member] [nickname] **changes the nick name of a user**
+`nick` [@mention] [nickname] **changes the nick name of a user**
 <br>
-`rnick` [member] **removes a nickname from a member**
+`rnick` [@mention] **removes a nickname from a member**
 <br>
 `botinvite` **sends a link to invite the bot to your server**
 <br>
@@ -78,7 +82,7 @@
 <br>
 `cap` [Image file not link] [text] **puts text over an image at the top if possible**
 <br>
-`poke` [member] **pokes a user**
+`poke` [@mention] **pokes a user**
 <br>
 `rword` **sends a random word from the English language**
 <br>
