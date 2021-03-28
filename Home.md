@@ -36,7 +36,7 @@
 <br>
 `whois` (member) **shows you a text wall about the member**
 <br>
-`pinhere` **creates a webhook and sets up the bot to repost pined messages**
+`pinhere` **creates a web-hook and sets up the bot to repost pined messages**
 <br>
 `weather` [city] **shows you the weather of a city**
 <br>
@@ -74,11 +74,13 @@
 <br>
 `ping` **shows the ping of the bot**
 <br>
-`udef` [word] **shows the preview of urban dictonary**
+`udef` [word] **shows the preview of urban dictionary**
 <br>
-`cap` [Image file not link] [text] **puts text over an image at the top if poossible**
+`cap` [Image file not link] [text] **puts text over an image at the top if possible**
 <br>
 `poke` [member] **pokes a user**
 <br>
+`rword` **sends a random word from the English language
+<br>
 
-### More commands will be comming soon, if you have any bug reports message me on discord @J2XG#0003
+### More commands will be coming soon, if you have any bug reports message me on discord @J2XG#0003
